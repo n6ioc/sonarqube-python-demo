@@ -1,0 +1,3 @@
+pysonar
+pytest
+pytest-cov
